@@ -52,5 +52,7 @@ This is the screenshot of the code to display the count of M and B in a target c
 
 ![](https://github.com/sahithyagadde/Big-Data-Analytics-And-Applications/blob/master/icp1/Screenshots/Screen%20Shot%202020-08-27%20at%2010.39.37%20PM.png)
 
-**Youtube Video Link:**
+**[Youtube Video Link](https://youtu.be/bYl1PzSQl2c)**
+
+
 
