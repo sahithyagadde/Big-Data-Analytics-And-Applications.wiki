@@ -51,3 +51,6 @@ This is the screenshot of the code to display the shape of the dataframe.
 This is the screenshot of the code to display the count of M and B in a target column and visualizing the same in a bar graph. 
 
 ![](https://github.com/sahithyagadde/Big-Data-Analytics-And-Applications/blob/master/icp1/Screenshots/Screen%20Shot%202020-08-27%20at%2010.39.37%20PM.png)
+
+**Youtube Video Link:**
+
